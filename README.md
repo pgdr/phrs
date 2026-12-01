@@ -8,6 +8,8 @@
 cargo install phrs
 ```
 
+**Warning.**  Installing `phrs` takes literally forever.
+
 ## Getting started
 
 Suppose `a.csv` contains:
